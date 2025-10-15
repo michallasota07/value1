@@ -1,0 +1,50 @@
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formularz value</title>
+    <style>
+      body {
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+      select,
+      label,
+      input {
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <form>
+        <label for="Imie">Imie</label>
+        <input type="text" id="Imie" name="Imie" value="Michał" />
+        <label for="nr.tel:">Numer telefonu:</label>
+        <input type="tel" id="nr.tel" name="nr.tel" value="+48 123 456 789" />
+        <label for="data">Data</label>
+        <input type="date" id="data" name="data" value="2024-06-01" />
+        <select name="lista" id="lista">
+          <option value="opcja1">Opcja 1</option>
+          <option value="opcja2">Opcja 2</option>
+          <option value="opcja3">Opcja 3</option>
+        </select>
+        <ol>
+          <li value="1">Element 1</li>
+          <li value="2">Element 2</li>
+          <li value="3">Element 3</li>
+        </ol>
+        <input type="reset" value="Wyczyść formularz" />
+        <label for="kolor">Wybór koloru</label>
+        <input type="color" id="kolor" name="kolor" value="#00FF00" />
+        <label for="czas" id="czas" name="czas">Wybór godziny</label>
+        <input type="time" id="czas" name="czas" value="15:00" />
+        <label for="checkbox" id="checkbox" name="checkbox">Zaznaczenie</label>
+        <input
+          type="checkbox"
+          id="checkbox"
+          name="checkbox"
+          value="zaznaczony"
+        />
+      </form>
+    </div>
+  </body>
+</html>
